@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lexis English - Flashcards</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="Lexis English">
+          <span class="brand-mark" aria-hidden="true">L</span>
+          <span>
+            <strong>Lexis</strong>
+            <small>ENGLISH ACADEMY</small>
+          </span>
+        </a>
+
+        <nav class="lesson-nav" aria-label="Conteúdo da aula">
+          <div class="nav-heading">START · LESSONS</div>
+          <div id="lessonMenu"></div>
+        </nav>
+
+        <div class="sidebar-progress">
+          <div class="progress-top">
+            <span>Progresso da aula</span>
+            <strong id="progressPercent">0%</strong>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Flashcards · Lesson 01</p>
+            <h1 id="lessonTitle">Prática completa</h1>
+          </div>
+          <button class="icon-button" id="shuffleButton" title="Embaralhar frases" aria-label="Embaralhar frases">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M4 20l6.5-6.5M21 3l-7.5 7.5M16 21h5v-5M14.5 14.5 21 21M4 4l5.5 5.5" /></svg>
+          </button>
+        </header>
+
+        <section class="study-area">
+          <div class="study-status">
+            <span id="cardPosition">Frase 1 de 64</span>
+            <span class="status-dot"></span>
+            <span id="masteredCount">0 dominadas</span>
+          </div>
+
+          <article class="flashcard" id="flashcard">
+            <button class="sound-button" id="listenButton" aria-label="Ouvir a frase">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5ZM15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" /></svg>
+            </button>
+
+            <div class="card-content">
+              <div class="language-label">ENGLISH</div>
+              <h2 id="englishText">I arrive at home.</h2>
+              <div class="translation">
+                <span>Português</span>
+                <p id="portugueseText">Eu chego em casa.</p>
+              </div>
+            </div>
+          </article>
+
+          <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+
+          <div class="controls">
+            <button class="nav-button" id="previousButton" aria-label="Frase anterior">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></svg>
+            </button>
+
+            <button class="speak-button" id="speakButton">
+              <span class="mic-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3" /><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8" /></svg>
+              </span>
+              <span>
+                <strong>Praticar pronúncia</strong>
+                <small>Toque e fale a frase</small>
+              </span>
+            </button>
+
+            <button class="nav-button" id="nextButton" aria-label="Próxima frase">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></svg>
+            </button>
+          </div>
+
+          <div class="page-control">
+            <button class="page-arrow" id="firstPage" aria-label="Primeira página">«</button>
+            <div class="page-dots" id="pageDots" aria-label="Paginação"></div>
+            <button class="page-arrow" id="lastPage" aria-label="Última página">»</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="lessonData.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
